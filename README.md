@@ -9,7 +9,11 @@ road-crash sequences and AUROC 0.551 on darkened frames (close to chance), and t
 
 ## Demo
 
-![Pose keypoints and GRU-head score over time](media/demo.gif)
+<!-- inline-videos -->
+**Demo** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/5db94c45-07e8-404e-ac59-d1306f3f007d
+
 
 **Video:** [media/demo.mp4](media/demo.mp4) (55 s, 960x540). Three sequences, each stitched from three clips of one DAD tester (normal driving, then drinking / talking on the phone (right) / reaching behind, then normal again). Left: the person's pose keypoints (and phone, cup or bottle boxes if detected) drawn on a blank canvas; no camera frame is shown. Right: the real pose head (`release/pt/driver_pose_gru_head_best.pt`) run on every 16-sample window, its predicted class, the score 1 - P(normal) and the alarm threshold (0.9996, set on the validation tester's normal windows). The score is plotted as -log10(1 - score) so the region near 1 is readable.
 
