@@ -1,0 +1,13 @@
+# Local (Mac) environment used to re-check the exported models. Training ran on a Colab T4 whose package versions were not recorded (unverified).
+torch==2.15.0
+timm==1.0.31
+coremltools==9.0
+numpy==2.4.6
+scikit-learn==1.9.1
+pandas==3.1.2
+opencv-python-headless==5.1.0.95
+pillow
+openpyxl            # reads the DADA-2000 annotation spreadsheet in train.py
+huggingface_hub     # extract.py
+ultralytics         # pose_dad/feats_raw.py (YOLO11 weights are downloaded by ultralytics, not shipped here; AGPL-3.0)
+matplotlib
